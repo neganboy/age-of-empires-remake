@@ -36,7 +36,7 @@ Ya no es un jueguito de pantalla pequeña: se juega en pantalla completa horizon
 - 🎮 **Control cómodo:** pensado para celular.
 - 🖥️ **Funciones PC:** extras inspirados en la versión de computadora.
 - 🔍 **Zoom estabilizador:** acerca y aleja la vista con suavidad.
-- 🔔 **Actualizaciones dentro del juego:** aviso opcional u obligatorio, búsqueda manual y descarga con espejo.
+- 🔔 **Actualizaciones dentro del juego:** aviso opcional u obligatorio, búsqueda manual y descarga desde GitHub.
 - 🐛 **Reportar un bug:** apartado dentro del juego.
 - ⚠️ **Aviso de edad:** información clara antes de jugar.
 - ☕ **Café PayPal:** apoya el desarrollo si te gusta el juego.
