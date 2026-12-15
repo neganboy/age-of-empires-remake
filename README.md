@@ -6,6 +6,8 @@
 
 **[📥 Descargar APK v1.55](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.55/AoE3Remake-v1.55.apk)**
 
+**[📥 Descargar APK v1.55 (espejo rápido)](https://drive.google.com/uc?id=1IswKiV4VM8b_Qv4a2xi7KiorsjLvd6rr&export=download)**
+
 **[☕ Invítame un café en PayPal](https://paypal.me/xNeganboyx)**
 
 La **v1.55** es la última versión.
@@ -44,7 +46,7 @@ Ya no es un jueguito de pantalla pequeña: se juega en pantalla completa horizon
 
 ## Cómo descargar
 
-1. Toca **[📥 Descargar APK v1.55](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.55/AoE3Remake-v1.55.apk)**.
+1. Toca **[📥 Descargar APK v1.55](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.55/AoE3Remake-v1.55.apk)** o el **[📥 espejo rápido](https://drive.google.com/uc?id=1IswKiV4VM8b_Qv4a2xi7KiorsjLvd6rr&export=download)**.
 2. Instala **AoE3Remake-v1.55.apk** en tu Android.
 3. Si tu celular lo pide, permite la instalación desde esa fuente.
 4. Crea tu perfil y ¡a conquistar!
@@ -80,5 +82,7 @@ Cada café se convierte en mapas más grandes, clima, animales, diálogos y nuev
 Conquista · Construye · Domina
 
 **[📥 Descargar APK v1.55](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.55/AoE3Remake-v1.55.apk)**
+
+**[📥 Descargar APK v1.55 (espejo rápido)](https://drive.google.com/uc?id=1IswKiV4VM8b_Qv4a2xi7KiorsjLvd6rr&export=download)**
 
 **[☕ Invítame un café en PayPal](https://paypal.me/xNeganboyx)**
