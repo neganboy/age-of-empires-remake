@@ -4,13 +4,11 @@
 
 📱 El Age of Empires de Java de toda la vida, completamente renovado y nativo para Android.
 
-**[📥 Descargar APK v1.59](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.59/AoE3Remake-v1.59.apk)**
-
-**[📥 Descargar APK v1.59 (espejo rápido)](https://drive.google.com/uc?id=1kid143_DY4wO5cw67IyMiNgfNruyw3fi&export=download)**
+**[📥 Descargar APK v1.60](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.60/AoE3Remake-v1.60.apk)**
 
 **[☕ Invítame un café en PayPal](https://paypal.me/xNeganboyx)**
 
-La **v1.59** es la última versión.
+La **v1.60** es la última versión.
 
 ## En palabras simples
 
