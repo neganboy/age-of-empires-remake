@@ -4,13 +4,13 @@
 
 📱 El Age of Empires de Java de toda la vida, completamente renovado y nativo para Android.
 
-**[📥 Descargar APK v1.58](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.58/AoE3Remake-v1.58.apk)**
+**[📥 Descargar APK v1.59](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.59/AoE3Remake-v1.59.apk)**
 
-**[📥 Descargar APK v1.58 (espejo rápido)](https://drive.google.com/uc?id=1PmtRS3FYKP6CnA1SjqTpo6EH77VOavrD&export=download)**
+**[📥 Descargar APK v1.59 (espejo rápido)](https://drive.google.com/uc?id=1kid143_DY4wO5cw67IyMiNgfNruyw3fi&export=download)**
 
 **[☕ Invítame un café en PayPal](https://paypal.me/xNeganboyx)**
 
-La **v1.58** es la última versión.
+La **v1.59** es la última versión.
 
 ## En palabras simples
 
@@ -38,7 +38,7 @@ Ya no es un jueguito de pantalla pequeña: se juega en pantalla completa horizon
 - 🎮 **Control cómodo:** pensado para celular.
 - 🖥️ **Funciones PC:** extras inspirados en la versión de computadora.
 - 🔍 **Zoom estabilizador:** acerca y aleja la vista con suavidad.
-- 🔔 **Actualizaciones dentro del juego:** aviso opcional u obligatorio, búsqueda manual y descarga con barra y porcentaje.
+- 🔔 **Actualizaciones dentro del juego:** aviso opcional u obligatorio, búsqueda manual y descarga con espejo.
 - 🐛 **Reportar un bug:** apartado dentro del juego.
 - ⚠️ **Aviso de edad:** información clara antes de jugar.
 - ☕ **Café PayPal:** apoya el desarrollo si te gusta el juego.
@@ -54,7 +54,7 @@ Ya no es un jueguito de pantalla pequeña: se juega en pantalla completa horizon
 
 ## Cómo descargar
 
-1. Toca **[📥 Descargar APK v1.58](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.58/AoE3Remake-v1.58.apk)** o el **[📥 espejo rápido](https://drive.google.com/uc?id=1PmtRS3FYKP6CnA1SjqTpo6EH77VOavrD&export=download)**.
+1. Toca **[📥 Descargar APK v1.58](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.58/AoE3Remake-v1.58.apk)**.
 2. Instala **AoE3Remake-v1.58.apk** en tu Android.
 3. Si tu celular lo pide, permite la instalación desde esa fuente.
 4. Crea tu perfil y ¡a conquistar!
@@ -84,13 +84,3 @@ Cada café se convierte en mapas más grandes, clima, animales, diálogos y nuev
 ---
 
 🏰 **AGE OF EMPIRES REMAKE v1.58**
-
-**Negan Studios**
-
-Conquista · Construye · Domina
-
-**[📥 Descargar APK v1.58](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.58/AoE3Remake-v1.58.apk)**
-
-**[📥 Descargar APK v1.58 (espejo rápido)](https://drive.google.com/uc?id=1PmtRS3FYKP6CnA1SjqTpo6EH77VOavrD&export=download)**
-
-**[☕ Invítame un café en PayPal](https://paypal.me/xNeganboyx)**
