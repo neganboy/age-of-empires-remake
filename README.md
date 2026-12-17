@@ -4,22 +4,20 @@
 
 📱 El Age of Empires de Java de toda la vida, completamente renovado y nativo para Android.
 
-**[📥 Descargar APK v1.72](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.72/AoE3Remake-v1.72.apk)**
+**[📥 Descargar APK v1.83](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.83/AoE3Remake-v1.83.apk)**
 
 **[☕ Invítame un café en PayPal](https://paypal.me/xNeganboyx)**
 
-La **v1.72** es la última versión.
+La **v1.83** es la última versión.
 
-## ✨ Novedades de la v1.72
+## ✨ Novedades de la v1.83
 
-- 📮 **Plan B online gratis:** si el camino directo no abre, el juego conecta solo por buzón gratuito. Tú eres el host, aunque tu internet sea CGNAT.
-- 🌐 **Salas por nombre:** crea tu sala con un nombre y tu amigo entra escribiendo ese nombre. Sin códigos raros.
-- 🎮 **Selección en cuadro con mando:** mantén X y mueve la palanca para dibujar el cuadro, como con un mouse.
-- 🏯 **5 civilizaciones:** Malta, Otomanos, Japón, China e India.
-- 🌍 **Columpus:** mapa gigante con 5 continentes, pueblos y ciudades madre por conquistar.
-- ⛵ **Barcos:** muelle, embarcar hasta 100 soldados, desembarcar y disparar.
-- 🎨 **Escenas nuevas:** menús diseñados por Alejandro, con transiciones suaves y scroll.
-- 🐛 **~440 bugs arreglados** en una limpieza extrema.
+- ⚡ **Más fluido:** optimización de rendimiento sin perder calidad ni efectos; minimapa repartido en varios frames y simulación más regular.
+- 🎮 **Cuadro como mouse:** selección rectangular con mando (A o X + palanca), sin esfera. LB/RB recorren slots, carrusel y menús.
+- 🖼️ **44 retratos nuevos** estilo colono y 32 iconos medallón dorado.
+- 📜 **Papel y placa simétricos:** fuente más grande y texto que no cabe con efecto pantalla en movimiento.
+- ⚠️ **Aviso en Online:** el multijugador en línea puede presentar fallos; el local (misma Wi-Fi) sí sirve.
+- 🐛 **Barrido de bugs** de jugabilidad, controles y texturas.
 
 ## En palabras simples
 
@@ -46,8 +44,8 @@ Ya no es un jueguito de pantalla pequeña: se juega en pantalla completa horizon
 
 ## Cómo descargar
 
-1. Toca **[📥 Descargar APK v1.72](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.72/AoE3Remake-v1.72.apk)**.
-2. Instala **AoE3Remake-v1.72.apk** en tu Android.
+1. Toca **[📥 Descargar APK v1.83](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.83/AoE3Remake-v1.83.apk)**.
+2. Instala **AoE3Remake-v1.83.apk** en tu Android.
 3. Si tu celular lo pide, permite la instalación desde esa fuente.
 4. Crea tu perfil y ¡a conquistar!
 
