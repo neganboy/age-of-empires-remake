@@ -4,11 +4,22 @@
 
 📱 El Age of Empires de Java de toda la vida, completamente renovado y nativo para Android.
 
-**[📥 Descargar APK v1.61](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.61/AoE3Remake-v1.61.apk)**
+**[📥 Descargar APK v1.72](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.72/AoE3Remake-v1.72.apk)**
 
 **[☕ Invítame un café en PayPal](https://paypal.me/xNeganboyx)**
 
-La **v1.61** es la última versión.
+La **v1.72** es la última versión.
+
+## ✨ Novedades de la v1.72
+
+- 📮 **Plan B online gratis:** si el camino directo no abre, el juego conecta solo por buzón gratuito. Tú eres el host, aunque tu internet sea CGNAT.
+- 🌐 **Salas por nombre:** crea tu sala con un nombre y tu amigo entra escribiendo ese nombre. Sin códigos raros.
+- 🎮 **Selección en cuadro con mando:** mantén X y mueve la palanca para dibujar el cuadro, como con un mouse.
+- 🏯 **5 civilizaciones:** Malta, Otomanos, Japón, China e India.
+- 🌍 **Columpus:** mapa gigante con 5 continentes, pueblos y ciudades madre por conquistar.
+- ⛵ **Barcos:** muelle, embarcar hasta 100 soldados, desembarcar y disparar.
+- 🎨 **Escenas nuevas:** menús diseñados por Alejandro, con transiciones suaves y scroll.
+- 🐛 **~440 bugs arreglados** en una limpieza extrema.
 
 ## En palabras simples
 
@@ -20,48 +31,27 @@ Ya no es un jueguito de pantalla pequeña: se juega en pantalla completa horizon
 
 ✨ El clásico de siempre, como nunca lo habías jugado. ✨
 
-## Todo lo que cambió
+## Todo lo que trae
 
 - 📺 **Pantalla completa horizontal:** aprovecha toda la pantalla de tu celular.
-- 👆 **Control touch:** comanda directo con el dedo.
-- 🗺️ **Mapas enormes x8:** continentes de arena completos para conquistar.
-- 🌐 **Online para 3 jugadores:** tres imperios, un solo trono.
-- 💬 **Chat online:** habla con tus amigos mientras juegan.
-- 🤝 **Equipo contra NPC poderoso:** unan fuerzas contra un enemigo temible.
-- ☁️ **Partidas en la nube con código:** guarda con nombre, míralas en tu lista y sigue con tu código, en cadena de códigos.
-- 👤 **Perfil de jugador:** tu identidad de conquistador en cada partida.
+- 👆 **Control touch y mando:** comanda con el dedo o con control.
+- 🗺️ **Mapas enormes:** continentes completos para conquistar.
+- 🌐 **Online:** salas por nombre, chat, equipo contra NPC poderoso.
+- ☁️ **Partidas en la nube con código:** guarda con nombre y sigue donde ibas.
 - 🌦️ **Clima vivo:** día, noche y lluvia sobre tu imperio.
-- 🦌 **Animales:** fauna que da vida al mapa.
-- 💬 **Diálogos:** historia y personalidad para tu aventura.
-- 🎮 **Control cómodo:** pensado para celular.
-- 🖥️ **Funciones PC:** extras inspirados en la versión de computadora.
-- 🔍 **Zoom estabilizador:** acerca y aleja la vista con suavidad.
-- 🔔 **Actualizaciones dentro del juego:** aviso opcional u obligatorio, búsqueda manual y descarga desde GitHub.
+- 🦌 **Animales y diálogos:** fauna y personalidad en cada partida.
+- 🔔 **Actualizaciones dentro del juego:** descarga la nueva versión sin salir.
 - 🐛 **Reportar un bug:** apartado dentro del juego.
-- ⚠️ **Aviso de edad:** información clara antes de jugar.
 - ☕ **Café PayPal:** apoya el desarrollo si te gusta el juego.
-
-## Novedades de la v1.58
-
-- 💬 Chat online.
-- 🤝 Equipo contra NPC poderoso.
-- 🖥️ Funciones PC.
-- 🔍 Zoom estabilizador.
-- 🛠️ Arreglos en actualización y en reportar bugs.
-- ⚠️ Aviso de edad.
 
 ## Cómo descargar
 
-1. Toca **[📥 Descargar APK v1.58](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.58/AoE3Remake-v1.58.apk)**.
-2. Instala **AoE3Remake-v1.58.apk** en tu Android.
+1. Toca **[📥 Descargar APK v1.72](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.72/AoE3Remake-v1.72.apk)**.
+2. Instala **AoE3Remake-v1.72.apk** en tu Android.
 3. Si tu celular lo pide, permite la instalación desde esa fuente.
 4. Crea tu perfil y ¡a conquistar!
 
 Todas las versiones están en [Releases](https://github.com/neganboy/age-of-empires-remake/releases).
-
-## Capturas
-
-📜 Capturas próximamente.
 
 ## Apoya a Negan Studios
 
@@ -78,7 +68,3 @@ Cada café se convierte en mapas más grandes, clima, animales, diálogos y nuev
 ## Aviso
 
 🔒 Proyecto privado: el código fuente no se comparte, solo se descarga el juego compilado.
-
----
-
-🏰 **AGE OF EMPIRES REMAKE v1.58**
