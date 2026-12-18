@@ -4,20 +4,22 @@
 
 📱 El Age of Empires de Java de toda la vida, completamente renovado y nativo para Android.
 
-**[📥 Descargar APK v1.83](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.83/AoE3Remake-v1.83.apk)**
+**[📥 Descargar APK v1.95](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.95/AoE3Remake-v1.95.apk)**
 
 **[☕ Invítame un café en PayPal](https://paypal.me/xNeganboyx)**
 
-La **v1.83** es la última versión.
+La **v1.95** es la última versión.
 
-## ✨ Novedades de la v1.83
+## ✨ Novedades de la v1.95
 
-- ⚡ **Más fluido:** optimización de rendimiento sin perder calidad ni efectos; minimapa repartido en varios frames y simulación más regular.
-- 🎮 **Cuadro como mouse:** selección rectangular con mando (A o X + palanca), sin esfera. LB/RB recorren slots, carrusel y menús.
-- 🖼️ **44 retratos nuevos** estilo colono y 32 iconos medallón dorado.
-- 📜 **Papel y placa simétricos:** fuente más grande y texto que no cabe con efecto pantalla en movimiento.
-- ⚠️ **Aviso en Online:** el multijugador en línea puede presentar fallos; el local (misma Wi-Fi) sí sirve.
-- 🐛 **Barrido de bugs** de jugabilidad, controles y texturas.
+- ⚡ **Cerebros NPC en C++:** 28–30 FPS peleando con ~950 NPC en el Poco F8 Pro, y se recuperan rápido.
+- 🏮 **Farolas de Asia** de noche con halo y parpadeo; luces base solo en el cristal real.
+- 📜 **Menú de partida nuevo** con Opciones avanzadas y animaciones suaves.
+- 🧠 **NPC más agresivos:** reaccionan rápido, tiradores con mejor blanco y sin dispersarse tras un cebo.
+- 🧱 **Murallas 10× vida**, esquinas arregladas y torres sobre muralla con dos mejoras.
+- 🏗️ **Construir en masa** marcando sitios uno por uno y Confirmar.
+- 💾 **Continuar/Escanear partidas**, guardar local/nube/ambas y exportar `.aoe3save`.
+- ⚠️ **Aviso en Online:** en línea puede presentar fallos; el local sí sirve.
 
 ## En palabras simples
 
@@ -44,8 +46,8 @@ Ya no es un jueguito de pantalla pequeña: se juega en pantalla completa horizon
 
 ## Cómo descargar
 
-1. Toca **[📥 Descargar APK v1.83](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.83/AoE3Remake-v1.83.apk)**.
-2. Instala **AoE3Remake-v1.83.apk** en tu Android.
+1. Toca **[📥 Descargar APK v1.95](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.95/AoE3Remake-v1.95.apk)**.
+2. Instala **AoE3Remake-v1.95.apk** en tu Android.
 3. Si tu celular lo pide, permite la instalación desde esa fuente.
 4. Crea tu perfil y ¡a conquistar!
 
