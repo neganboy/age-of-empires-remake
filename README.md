@@ -1,70 +1,97 @@
+<div align="center">
+
+<img src="assets/banner-v2.03.jpg" alt="AGE OF EMPIRES REMAKE v2.03 — Negan Studios" width="100%">
+
 # 🏰 AGE OF EMPIRES REMAKE
 
-**Negan Studios**
+### ✨ Negan Studios ✨
 
-📱 El Age of Empires de Java de toda la vida, completamente renovado y nativo para Android.
+**El clásico de siempre, como nunca lo habías jugado.**
 
-**[📥 Descargar APK v1.95](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.95/AoE3Remake-v1.95.apk)**
+[![Descargar v2.03](https://img.shields.io/badge/📥_DESCARGAR-v2.03-d4af37?style=for-the-badge&labelColor=1a1408)](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.03/AoE3Remake-v2.03.apk)
+[![Android](https://img.shields.io/badge/Android-horizontal-3ddc84?style=for-the-badge&labelColor=1a1408)](https://github.com/neganboy/age-of-empires-remake/releases/tag/v2.03)
+[![Café](https://img.shields.io/badge/☕_Invítame_un_café-PayPal-0070ba?style=for-the-badge&labelColor=1a1408)](https://paypal.me/xNeganboyx)
 
-**[☕ Invítame un café en PayPal](https://paypal.me/xNeganboyx)**
+</div>
 
-La **v1.95** es la última versión.
+---
 
-## ✨ Novedades de la v1.95
+## ✨ Novedades de la v2.03
 
-- ⚡ **Cerebros NPC en C++:** 28–30 FPS peleando con ~950 NPC en el Poco F8 Pro, y se recuperan rápido.
-- 🏮 **Farolas de Asia** de noche con halo y parpadeo; luces base solo en el cristal real.
-- 📜 **Menú de partida nuevo** con Opciones avanzadas y animaciones suaves.
-- 🧠 **NPC más agresivos:** reaccionan rápido, tiradores con mejor blanco y sin dispersarse tras un cebo.
-- 🧱 **Murallas 10× vida**, esquinas arregladas y torres sobre muralla con dos mejoras.
-- 🏗️ **Construir en masa** marcando sitios uno por uno y Confirmar.
-- 💾 **Continuar/Escanear partidas**, guardar local/nube/ambas y exportar `.aoe3save`.
-- ⚠️ **Aviso en Online:** en línea puede presentar fallos; el local sí sirve.
+- ⚡ **Optimizaciones**
+- 🛠️ **Correcciones**
+- 🚀 **Mejoras de rendimiento**
+- 🌟 **Mejoras generales**
 
-## En palabras simples
+> 📱 La **v2.03** es la última versión.
+
+---
+
+## 📸 Capturas
+
+<div align="center">
+
+<img src="assets/captura-menu.jpg" alt="Menú de partida" width="100%">
+
+**Menú de partida**
+
+<img src="assets/captura-ajustes.jpg" alt="Ajustes" width="100%">
+
+**Ajustes**
+
+<img src="assets/captura-actualizaciones.jpg" alt="Actualizaciones" width="100%">
+
+**Actualizaciones**
+
+<img src="assets/captura-avanzadas.jpg" alt="Avanzadas" width="100%">
+
+**Avanzadas**
+
+</div>
+
+---
+
+## 👑 En palabras simples
 
 ¿Recuerdas el Age of Empires de Java de los celulares de antes?
 
-Es ese mismo juego que amas, pero completamente renovado y hecho nativo para Android por Negan Studios.
+Es ese mismo juego que amas, completamente renovado y nativo para Android por **Negan Studios**: pantalla completa horizontal, con tus dedos, mapas enormes, online con amigos y partidas en la nube.
 
-Ya no es un jueguito de pantalla pequeña: se juega en pantalla completa horizontal, con tus dedos, en mapas enormes, online con amigos y con partidas en la nube.
+## 🎮 Todo lo que trae
 
-✨ El clásico de siempre, como nunca lo habías jugado. ✨
+- 📺 **Pantalla completa horizontal**
+- 👆 **Control touch y mando**
+- 🗺️ **Mapas enormes**
+- 🌐 **Online con amigos**
+- ☁️ **Partidas en la nube**
+- 🌦️ **Clima vivo: día, noche y lluvia**
+- 🦌 **Animales y diálogos**
+- 🔔 **Actualizaciones dentro del juego**
+- 🐛 **Reportar un bug desde el juego**
 
-## Todo lo que trae
+## 📥 Cómo descargar
 
-- 📺 **Pantalla completa horizontal:** aprovecha toda la pantalla de tu celular.
-- 👆 **Control touch y mando:** comanda con el dedo o con control.
-- 🗺️ **Mapas enormes:** continentes completos para conquistar.
-- 🌐 **Online:** salas por nombre, chat, equipo contra NPC poderoso.
-- ☁️ **Partidas en la nube con código:** guarda con nombre y sigue donde ibas.
-- 🌦️ **Clima vivo:** día, noche y lluvia sobre tu imperio.
-- 🦌 **Animales y diálogos:** fauna y personalidad en cada partida.
-- 🔔 **Actualizaciones dentro del juego:** descarga la nueva versión sin salir.
-- 🐛 **Reportar un bug:** apartado dentro del juego.
-- ☕ **Café PayPal:** apoya el desarrollo si te gusta el juego.
-
-## Cómo descargar
-
-1. Toca **[📥 Descargar APK v1.95](https://github.com/neganboy/age-of-empires-remake/releases/download/v1.95/AoE3Remake-v1.95.apk)**.
-2. Instala **AoE3Remake-v1.95.apk** en tu Android.
+1. Toca **[📥 Descargar APK v2.03](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.03/AoE3Remake-v2.03.apk)**.
+2. Instala **AoE3Remake-v2.03.apk** en tu Android.
 3. Si tu celular lo pide, permite la instalación desde esa fuente.
-4. Crea tu perfil y ¡a conquistar!
+4. Crea tu perfil y ¡a conquistar! ⚔️
 
 Todas las versiones están en [Releases](https://github.com/neganboy/age-of-empires-remake/releases).
 
-## Apoya a Negan Studios
+---
 
-☕ [Invítame un café para poder seguir desarrollando](https://paypal.me/xNeganboyx)
+<div align="center">
+
+## ☕ Apoya a Negan Studios
+
+**[Invítame un café en PayPal](https://paypal.me/xNeganboyx)**
 
 Cada café se convierte en mapas más grandes, clima, animales, diálogos y nuevas batallas.
 
-¡Gracias por apoyar el desarrollo independiente de Negan Studios! 🙏
-
-## Campaña
+¡Gracias por apoyar el desarrollo independiente! 🙏
 
 🚧 La campaña está en parcheo.
 
-## Aviso
-
 🔒 Proyecto privado: el código fuente no se comparte, solo se descarga el juego compilado.
+
+</div>
