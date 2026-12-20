@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-v2.03.jpg" alt="AGE OF EMPIRES REMAKE v2.03 — Negan Studios" width="100%">
+<img src="assets/banner-v2.04.jpg" alt="AGE OF EMPIRES REMAKE v2.04 — Negan Studios" width="100%">
 
 # 🏰 AGE OF EMPIRES REMAKE
 
@@ -8,23 +8,23 @@
 
 **El clásico de siempre, como nunca lo habías jugado.**
 
-[![Descargar Android v2.03](https://img.shields.io/badge/📱_ANDROID-v2.03-d4af37?style=for-the-badge&labelColor=1a1408)](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.03/AoE3Remake-v2.03.apk)
-[![Descargar Windows v2.03](https://img.shields.io/badge/🪟_WINDOWS-v2.03-00adef?style=for-the-badge&labelColor=1a1408)](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.03/AGE-OF-EMPIRES-REMAKE-v2.03-Windows.zip)
-[![Android y Windows](https://img.shields.io/badge/Android_y_Windows-horizontal-3ddc84?style=for-the-badge&labelColor=1a1408)](https://github.com/neganboy/age-of-empires-remake/releases/tag/v2.03)
+[![Descargar Android v2.04](https://img.shields.io/badge/📱_ANDROID-v2.04-d4af37?style=for-the-badge&labelColor=1a1408)](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.04/AoE3Remake-v2.04.apk)
+[![Descargar Windows v2.04](https://img.shields.io/badge/🪟_WINDOWS-v2.04-00adef?style=for-the-badge&labelColor=1a1408)](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.04/AGE-OF-EMPIRES-REMAKE-v2.04-Windows.zip)
+[![Android y Windows](https://img.shields.io/badge/Android_y_Windows-horizontal-3ddc84?style=for-the-badge&labelColor=1a1408)](https://github.com/neganboy/age-of-empires-remake/releases/tag/v2.04)
 [![Café](https://img.shields.io/badge/☕_Invítame_un_café-PayPal-0070ba?style=for-the-badge&labelColor=1a1408)](https://paypal.me/xNeganboyx)
 
 </div>
 
 ---
 
-## ✨ Novedades de la v2.03
+## ✨ Novedades de la v2.04
 
 - ⚡ **Optimizaciones**
 - 🛠️ **Correcciones**
 - 🚀 **Mejoras de rendimiento**
 - 🌟 **Mejoras generales**
 
-> 📱 La **v2.03** es la última versión.
+> 📱 La **v2.04** es la última versión.
 
 ---
 
@@ -74,16 +74,16 @@ Es ese mismo juego que amas, completamente renovado por **Negan Studios** para *
 
 ### 📱 Android
 
-1. Toca **[📥 Descargar APK v2.03](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.03/AoE3Remake-v2.03.apk)**.
-2. Instala **AoE3Remake-v2.03.apk** en tu Android.
+1. Toca **[📥 Descargar APK v2.04](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.04/AoE3Remake-v2.04.apk)**.
+2. Instala **AoE3Remake-v2.04.apk** en tu Android.
 3. Si tu celular lo pide, permite la instalación desde esa fuente.
 4. Crea tu perfil y ¡a conquistar! ⚔️
 
 ### 🪟 Windows
 
-1. Toca **[📥 Descargar Windows v2.03](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.03/AGE-OF-EMPIRES-REMAKE-v2.03-Windows.zip)**.
+1. Toca **[📥 Descargar Windows v2.04](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.04/AGE-OF-EMPIRES-REMAKE-v2.04-Windows.zip)**.
 2. Descomprime el ZIP en una carpeta.
-3. Abre **AGE-OF-EMPIRES-REMAKE-v2.03.exe** — pantalla completa, con mouse, teclado y mando.
+3. Abre **AGE-OF-EMPIRES-REMAKE-v2.04.exe** — pantalla completa, con mouse, teclado y mando.
 4. Crea tu perfil y ¡a conquistar! ⚔️
 
 Todas las versiones están en [Releases](https://github.com/neganboy/age-of-empires-remake/releases).
