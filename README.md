@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-v2.04.jpg" alt="AGE OF EMPIRES REMAKE v2.04 — Negan Studios" width="100%">
+<img src="assets/banner-v2.06.jpg" alt="AGE OF EMPIRES REMAKE v2.06 — Negan Studios" width="100%">
 
 # 🏰 AGE OF EMPIRES REMAKE
 
@@ -8,23 +8,37 @@
 
 **El clásico de siempre, como nunca lo habías jugado.**
 
-[![Descargar Android v2.04](https://img.shields.io/badge/📱_ANDROID-v2.04-d4af37?style=for-the-badge&labelColor=1a1408)](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.04/AoE3Remake-v2.04.apk)
-[![Descargar Windows v2.04](https://img.shields.io/badge/🪟_WINDOWS-v2.04-00adef?style=for-the-badge&labelColor=1a1408)](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.04/AGE-OF-EMPIRES-REMAKE-v2.04-Windows.zip)
-[![Android y Windows](https://img.shields.io/badge/Android_y_Windows-horizontal-3ddc84?style=for-the-badge&labelColor=1a1408)](https://github.com/neganboy/age-of-empires-remake/releases/tag/v2.04)
+[![Android normal v2.06](https://img.shields.io/badge/📱_ANDROID_NORMAL-v2.06-d4af37?style=for-the-badge&labelColor=1a1408)](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.06/AoE3Remake-v2.06.apk)
+[![Android Rust v2.06](https://img.shields.io/badge/📱_ANDROID_RUST-v2.06-b7410e?style=for-the-badge&labelColor=1a1408)](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.06/AoE3Remake-v2.06-Rust.apk)
 [![Café](https://img.shields.io/badge/☕_Invítame_un_café-PayPal-0070ba?style=for-the-badge&labelColor=1a1408)](https://paypal.me/xNeganboyx)
 
 </div>
 
 ---
 
-## ✨ Novedades de la v2.04
+## ✨ Novedades de la v2.06
 
 - ⚡ **Optimizaciones**
 - 🛠️ **Correcciones**
 - 🚀 **Mejoras de rendimiento**
 - 🌟 **Mejoras generales**
+- 📱 **Ahora hay dos ediciones para elegir**
 
-> 📱 La **v2.04** es la última versión.
+> 📱 La **v2.06** es la última versión. Aún no está probada en el teléfono de Alejandro; si ves algo raro, repórtalo desde el juego.
+
+## 📥 ¿Cuál descargo?
+
+### 📱 Android normal — la de siempre
+
+**[📥 Descargar Android normal v2.06](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.06/AoE3Remake-v2.06.apk)**
+
+Actualiza tu juego de siempre y **conserva tus partidas**. Si ya lo tienes instalado, esta es la tuya.
+
+### 📱 Android Rust — edición aparte
+
+**[📥 Descargar Android Rust v2.06](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.06/AoE3Remake-v2.06-Rust.apk)**
+
+Se instala **al lado** del juego normal, como un juego aparte, con sus **partidas separadas**. No reemplaza al normal: puedes tener los dos a la vez.
 
 ---
 
@@ -74,12 +88,14 @@ Es ese mismo juego que amas, completamente renovado por **Negan Studios** para *
 
 ### 📱 Android
 
-1. Toca **[📥 Descargar APK v2.04](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.04/AoE3Remake-v2.04.apk)**.
-2. Instala **AoE3Remake-v2.04.apk** en tu Android.
+1. Toca **[📥 Android normal](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.06/AoE3Remake-v2.06.apk)** o **[📥 Android Rust](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.06/AoE3Remake-v2.06-Rust.apk)**.
+2. Instala el archivo en tu Android.
 3. Si tu celular lo pide, permite la instalación desde esa fuente.
 4. Crea tu perfil y ¡a conquistar! ⚔️
 
 ### 🪟 Windows
+
+La versión de Windows sigue siendo la **v2.04**:
 
 1. Toca **[📥 Descargar Windows v2.04](https://github.com/neganboy/age-of-empires-remake/releases/download/v2.04/AGE-OF-EMPIRES-REMAKE-v2.04-Windows.zip)**.
 2. Descomprime el ZIP en una carpeta.
